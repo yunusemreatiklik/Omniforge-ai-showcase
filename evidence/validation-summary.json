@@ -1,0 +1,44 @@
+{
+  "version": "1.0.0-rc.1",
+  "date": "2026-12-08",
+  "provenance": "Sanitized summary of owner-run Windows audit and managed-tests log; not an independently signed audit.",
+  "tested_source_sha256": "7b9e7c71944e66f1b6844e008a089cd7acaa344d6d73b8096a628b51a0234241",
+  "test_summary": {
+    "archive_blockers": 0,
+    "static_review_points": 1,
+    "listener_check": "pass",
+    "http_passed": 48,
+    "http_failed": 0,
+    "http_review": 0,
+    "http_unmeasured": 0,
+    "python_environments": {
+      "core": "pass",
+      "advanced": "pass"
+    },
+    "npm_inventory": "pass",
+    "osv_complete": true,
+    "osv_checked_versions": 832,
+    "osv_affected_versions": 0,
+    "pytest_passed": 556,
+    "pytest_failed": 0,
+    "pytest_skipped": 1,
+    "pytest_errors": 0,
+    "promptfoo_six_passed": true,
+    "managed_status": "pass",
+    "decision": "MANUAL_REVIEW_REQUIRED",
+    "limitations": "No production security certification. Review static findings, upstream licenses, local-user trust, runtime binaries and OS vulnerabilities, auth, and deployment threat model. No load/DoS tests, no GPU checks. OSV absence is not proof of safety."
+  },
+  "connected_workflow_ms": 15434.03,
+  "queued_workflow_ms": 8647.19,
+  "advanced_probes": {
+    "mcp_stdio": "passed",
+    "rapidfuzz_reference_similarity": "passed",
+    "pydantic_ai_local": "passed",
+    "docling_office": "passed"
+  },
+  "notes": [
+    "One core test skipped because RapidFuzz was absent; advanced integration passed.",
+    "Workflow times are single runs with different converters, not a comparative benchmark.",
+    "No application source or raw logs are distributed."
+  ]
+}
